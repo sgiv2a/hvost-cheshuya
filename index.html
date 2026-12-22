@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Эко-кафе «Хвост и Чешуя»</title>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; margin: 0; color: #26221e; line-height: 1.6; }
+    nav { background: #2d4a3e; padding: 15px; position: sticky; top: 0; text-align: center; }
+    nav a { color: #fff; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    section { max-width: 900px; margin: auto; padding: 40px 20px; }
+    .hero { text-align: center; background: #eef3ef; padding: 60px 20px; }
+    .about { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+    .about img { width: 240px; border-radius: 12px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; }
+    .gallery img { width: 100%; border-radius: 8px; }
+    form { display: flex; flex-direction: column; gap: 10px; max-width: 450px; }
+    input, textarea, button { padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; }
+    button { background: #3b6e5c; color: #fff; border: none; cursor: pointer; }
+    footer { background: #2d4a3e; color: #fff; text-align: center; padding: 25px; }
+    footer a { color: #b7e4c7; margin: 0 8px; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Главная</a>
+  <a href="#about">О пространстве</a>
+  <a href="#gallery">Наши жители</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+
+<div id="home" class="hero">
+  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3b6e5c" stroke-width="2">
+    <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+    <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+    <line x1="6" y1="1" x2="6" y2="4"/>
+    <line x1="10" y1="1" x2="10" y2="4"/>
+    <line x1="14" y1="1" x2="14" y2="4"/>
+  </svg>
+  <h1>Эко-кофейня «Хвост и Чешуя»</h1>
+  <p>Спешелти-кофе • Знакомство с ручными грызунами и рептилиями • Уютное пространство в Петербурге</p>
+</div>
+
+<section id="about">
+  <h2>О нашем пространстве</h2>
+  <div class="about">
+    <img src="photo.jpg" alt="Главный резидент кофейни">
+    <p>«Хвост и Чешуя» — это необычная кофейня и клуб любителей экзотических и декоративных питомцев в Санкт-Петербурге. У нас можно выпить свежий авторский кофе, поработать за ноутбуком и в спокойной обстановке пообщаться с нашими ручными жителями — любопытными декоративными крысами и невозмутимой бородатой агамой. Мы рассказываем гостям о правильном уходе за необычными животными, дарим тёплые эмоции и создаём по-настоящему душевную атмосферу.</p>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Наши пушистые и чешуйчатые резиденты</h2>
+  <div class="gallery">
+    <img src="work1.jpg" alt="Резидент кофейни 1">
+    <img src="work2.jpg" alt="Резидент кофейни 2">
+    <img src="work3.jpg" alt="Резидент кофейни 3">
+    <img src="work4.jpg" alt="Резидент кофейни 4">
+    <img src="work5.jpg" alt="Резидент кофейни 5">
+
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Записаться в гости</h2>
+  <form onsubmit="alert('Заявка принята! Наши хвостатые и чешуйчатые жители ждут вас.'); return false;">
+    <input type="text" placeholder="Ваше имя" required>
+    <input type="email" placeholder="Ваш Email" required>
+    <textarea rows="4" placeholder="Дата, время визита и пожелания" required></textarea>
+    <button type="submit">Забронировать</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Эко-кофейня «Хвост и Чешуя»</p>
+  <p>
+    <a href="tel:+79991234567">+7 (999) 123-45-67</a> |
+    <a href="mailto:info@hvost-cheshuya.ru">info@hvost-cheshuya.ru</a>
+  </p>
+  <p>
+    <a href="https://vk.com" target="_blank">ВКонтакте</a> |
+    <a href="https://t.me" target="_blank">Telegram</a>
+  </p>
+</footer>
+
+</body>
+</html>
